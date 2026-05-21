@@ -51,16 +51,16 @@ sudo apt install libleveldb-dev
 ```
 2. Set up a Bitgesell Node as you would need a full copy of the Blockchain
 ```
-wget wget https://github.com/BitgesellOfficial/bitgesell/releases/download/0.1.9/bitgesell_0.1.9_amd64.deb
+wget https://github.com/BitgesellOfficial/bitgesell/releases/download/0.1.9/bitgesell_0.1.9_amd64.deb
 wget http://ports.ubuntu.com/pool/main/p/perl/perl-modules-5.30_5.30.0-9build1_all.deb
 dpkg -i perl-modules-5.30_5.30.0-9build1_all.deb
-dpkg -i bitgesell_0.1.9_amd64.deb 
+dpkg -i bitgesell_0.1.9_amd64.deb
 ```
 
 After that, if you have [Go](https://golang.org/) installed you can do:
 
 ```
-go install github.com/naftalimurgor/bgl-utxo-dump@latest
+go install github.com/BitgesellOfficial/bitgesell-utxo-dump@latest
 ```
 
 This will create a binary called `bgl-utxo-dump`, which you can call from the command line:
